@@ -603,7 +603,7 @@ insufficient. Never commit deployment keys or use them for frontend signing.
 | Arwa Atallah Aloufi | 4455501 | Setup and Data Architecture |
 | Shouq Essa Alsayfi | 4455603 | Access Control |
 | Jana | TBD | Issuance and PDF Hashing |
-| Mona Alharbi | 4455413 | Verification and Revocation |
+| Mona Saleh Alharbi | 4455413 | Verification and Revocation |
 | Yara | TBD | Testing and Coverage |
 | Jana | TBD | Security and Gas Optimization |
 | Raghad | TBD | Deployment and Web3 Integration |
