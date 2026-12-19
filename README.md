@@ -600,12 +600,12 @@ insufficient. Never commit deployment keys or use them for frontend signing.
 
 | Member | Student ID | Responsibility |
 |---|---|---|
-| Arwa Atallah Aloufi | 4455501 | Setup and Data Architecture |
-| Shouq Essa Alsayfi | 4455603 | Access Control |
-| Jana Adel Alahmadi | 4456363 | Issuance and PDF Hashing |
-| Mona Saleh Alharbi | 4455413 | Verification and Revocation |
-| Yara Adnan Alhazmi | 4456259 | Testing and Coverage |
-| Jana Abdulrahim Almarwani | 4455652 | Security and Gas Optimization |
-| Raghad Abdulrahman Aljohani | 4454803 | Deployment and Web3 Integration |
-| Shaden Ahmed Madkhali | 4455992 | Streamlit User Interface |
+| Arwa Atallah Aloufi | 4455501 | Project Foundation, Data Architecture, Build Configuration, Deployment Setup, and Testing |
+| Shouq Essa Alsayfi | 4455603 | Access Control, Wallet Authentication, Authorization Management, and Testing |
+| Jana Adel Alahmadi | 4456363 | Credential Issuance, PDF Processing, Digital Hashing, and Testing |
+| Mona Saleh Alharbi | 4455413 | Credential Verification, Blockchain Integration, Data Retrieval, and Testing |
+| Yara Adnan Alhazmi | 4456259 | Credential Revocation, Wallet Transactions, Transaction Management, and Testing |
+| Jana Abdulrahim Almarwani | 4455652 | Smart Contract Registry, Credential Data Management, Data Integrity, and Edge Case Testing |
+| Raghad Abdulrahman Aljohani | 4454803 | Application Development, System Workflow Integration, Backend Connectivity, and Testing |
+| Shaden Ahmed Madkhali | 4455992 | User Interface Development, Integration Testing, Security Analysis, and Gas Benchmarking |
 
