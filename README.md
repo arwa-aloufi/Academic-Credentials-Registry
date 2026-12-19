@@ -602,10 +602,10 @@ insufficient. Never commit deployment keys or use them for frontend signing.
 |---|---|---|
 | Arwa Atallah Aloufi | 4455501 | Setup and Data Architecture |
 | Shouq Essa Alsayfi | 4455603 | Access Control |
-| Jana | TBD | Issuance and PDF Hashing |
+| Jana Adel Alahmadi | 4456363 | Issuance and PDF Hashing |
 | Mona Saleh Alharbi | 4455413 | Verification and Revocation |
-| Yara | TBD | Testing and Coverage |
-| Jana | TBD | Security and Gas Optimization |
-| Raghad | TBD | Deployment and Web3 Integration |
-| Shaden | TBD | Streamlit User Interface |
+| Yara Adnan Alhazmi | 4456259 | Testing and Coverage |
+| Jana Abdulrahim Almarwani | 4455652 | Security and Gas Optimization |
+| Raghad Abdulrahman Aljohani | 4454803 | Deployment and Web3 Integration |
+| Shaden Ahmed Madkhali | 4455992 | Streamlit User Interface |
 
